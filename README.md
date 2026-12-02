@@ -41,3 +41,4 @@ npm start
 - `data/` — Product catalog data
 - `public/assets/` — Product images and logo
 # mayur-uniquoters-2
+# sys-vanilla
